@@ -113,8 +113,9 @@ The full tree is in `README.md` under "Repository layout". Two files it does not
    only. A wrong sense found once (ingestion read as eating, work teams as sports teams, cloud as
    weather, a lakehouse as a house by a lake, a copilot as an aircraft co-pilot) goes in the gate's
    sense list so it cannot come back, and a name found translated once (Anthropic, Kinesis, Oracle)
-   goes in its list of names that stay as written. A machine translation of a short label is never
-   final until it has been read in context.
+   goes in its list of names that stay as written. Japanese takes no space between katakana words
+   ("ユースケース"), inside a number range ("1～10 GB") or after a full stop, and the gate fails on
+   any. A machine translation of a short label is never final until it has been read in context.
 
 ## 4. Links policy
 
