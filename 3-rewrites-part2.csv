@@ -1,0 +1,222 @@
+file,English,before,after
+_common,"Tick, reference, corporate-actions and index feeds delivered to subscribers and vendors over Delta Sharing rather than file drops and FTP.",ファイルドロップや FTP ではなく、Delta Sharing 経由で購読者やベンダーに配信されるティック、リファレンス、コーポレートアクション、インデックスフィード。,ファイル受け渡しや FTP ではなく、Delta Sharing 経由で契約者やベンダーに配信されるティック、リファレンス、コーポレートアクション、指数のフィード。
+_common,Top questions it answers,よくある質問に答えます,答えられる主な質問
+_common,Trade Marketing,貿易マーケティング,トレードマーケティング
+_common,Trade Promotion Management (TPM),貿易促進管理 (TPM),販促管理 (TPM)
+_common,"Trade, order and reference data are conformed to Gold with Unity Catalog lineage; MiFID II and CAT submissions are generated and filed from contracted products with a full audit trail.",取引、注文、および参照データは、Unity Catalog データ系統を持つ Gold に準拠しています。MiFID II および CAT の提出は、完全な監査証跡を備えた契約製品から生成され、ファイルされます。,取引、注文、参照データは、Unity Catalog のリネージ付きで Gold に整合されます。MiFID II および CAT の報告は、完全な監査証跡を備えたデータプロダクトから生成され、提出されます。
+_common,Trade-spend ROI,貿易支出のROI,販促費のROI
+_common,Trading & Dispatch,トレーディング＆ジェネレーションディスパッチ,取引と給電指令
+_common,Trading & Settlement,お取引・お支払い決済,取引と決済
+_common,"Trading desks, quant research and market-data engineering.",トレーディングデスク、クオンツリサーチ、マーケットデータエンジニアリング。,トレーディングデスク、クオンツリサーチ、市場データエンジニアリング。
+_common,"Trading desks, quant research and valuation teams.",トレーディングデスク、クオンツ調査および評価チーム。,トレーディングデスク、クオンツリサーチ、バリュエーションチーム。
+_common,"Traffic is processed within the same country as the workspace region for Japan and Korea when you disable cross-Geo processing. Indonesia traffic is processed in Asia Geo. For other countries in the Asia Geo, including Singapore and Hong Kong, this feature requires cross-Geo processing.",地域間処理を無効にすると、トラフィックは日本と韓国のワークスペースリージョンと同じ国内で処理されます。インドネシアのトラフィックは Asia Geo で処理されます。シンガポールや香港など、アジア地域の他の国の場合、この機能には地域間の処理が必要です。,Geo 間処理を無効にすると、日本と韓国では、トラフィックはワークスペースのリージョンと同じ国内で処理されます。インドネシアのトラフィックは Asia Geo で処理されます。シンガポールや香港など、Asia Geo の他の国や地域では、この機能に Geo 間処理が必要です。
+_common,"Traffic is processed within the same country or territory as the workspace region for Brazil, Canada, Japan, Korea, Singapore, and United Kingdom when you disable cross-Geo processing. For other countries in the Asia Geo, this feature is supported by models in Asia Geo if cross-Geo processing is disabled. ‡ For Custom Model Serving, GPU endpoints run in the workspace's region and may run in another region in the same Geo when GPU capacity in that region is short.",地域間処理を無効にすると、トラフィックは、ブラジル、カナダ、日本、韓国、シンガポール、英国のワークスペースリージョンと同じ国または地域内で処理されます。アジア地域の他の国の場合、地域間処理が無効になっている場合、この機能はアジア地域のモデルでサポートされます。Custom Model Serving の場合、GPU エンドポイントはワークスペースのリージョンで実行されますが、そのリージョンの GPU 容量が不足している場合は、同じ地域内の別のリージョンで実行される場合があります。,Geo 間処理を無効にすると、ブラジル、カナダ、日本、韓国、シンガポール、英国では、トラフィックはワークスペースのリージョンと同じ国または地域内で処理されます。Asia Geo の他の国では、Geo 間処理が無効の場合、この機能は Asia Geo のモデルでサポートされます。‡ Custom Model Serving の場合、GPU エンドポイントはワークスペースのリージョンで実行されますが、そのリージョンの GPU 容量が不足している場合は、同じ Geo 内の別のリージョンで実行されることがあります。
+_common,"Traffic, conversion and labor against plan on Databricks Apps over Lakebase.",Lakebase よりも Databricks Apps の計画に対するトラフィック、変換、労働力。,来店客数、購買率、人件費の計画対比を、Lakebase を基盤とする Databricks Apps で提供します。
+_common,Trains an anomaly model on streaming sensor data landed into Delta; the wind-turbine demo adds AutoML failure prediction and GenAI work-order generation.,Delta に到達したストリーミングセンサーデータで異常モデルをトレーニングします。風力タービンのデモには、AutoML の故障予測と GenAI の作業指示生成が追加されています。,Delta に取り込まれたストリーミングセンサーデータで異常検知モデルをトレーニングします。風力タービンのデモでは、AutoML による故障予測と GenAI による作業指示書の生成が加わります。
+_common,Transaction and order-event reporting to the regulator produced from the same governed tables the firm trades on.,規制当局への取引および注文イベントのレポートは、企業が取引するのと同じ管理テーブルから作成されます。,規制当局への取引および注文イベントの報告は、自社の取引に使うのと同じガバナンス下のテーブルから作成されます。
+_common,Transport utilisation,交通機関の利用,伝送路の使用率
+_common,Transportation Ops,輸送作戦,輸送業務
+_common,Treasury & Settlement,財務部門 & 証券決済,財務と決済
+_common,"Treasury, Finance and Risk analysts.",財務部門、財務およびリスクアナリスト。,財務部門、経理、リスクのアナリスト。
+_common,Triggers Databricks jobs over the REST API and polls for completion; Dagster works the same way through its Databricks integration.,REST API 経由で Databricks ジョブをトリガーし、完了をポーリングします。Dagster は、Databricks 統合を通じて同じように機能します。,REST API 経由で Databricks ジョブをトリガーし、完了をポーリングします。Dagster も、Databricks 統合を通じて同じように機能します。
+_common,"Turn any Genie One conversation into a reusable, shareable agent. The evolution of Genie Spaces into curated, domain-scoped agents that reason over governed tables and, in Agent mode, over files in Unity Catalog volumes and external tools connected through MCP. The low-code replacement for Knowledge Assistant and Supervisor Agent.",Genie One の会話を再利用可能で共有可能な AI エージェントに変えます。Genie Spaces は、管理されたテーブルを推論し、AI エージェントモードでは Unity Catalog ボリューム内のファイルと MCP を介して接続された外部ツールを推論する、厳選されたドメインスコープの AI エージェントに進化しました。Knowledge Assistant および Supervisor AI エージェントのローコード代替品。,Genie One の会話を再利用可能で共有可能な AI エージェントに変えます。Genie Spaces が発展した、ドメインを絞ってキュレーションされた AI エージェントです。ガバナンス下のテーブルに加え、Agent モードでは Unity Catalog ボリューム内のファイルや MCP で接続された外部ツールも対象に推論します。Knowledge Assistant および Supervisor Agent のローコードの後継です。
+_common,Turn buying signals into pipeline with Sendoso gifts in Genie One,Genie One の Sendoso ギフトで購入シグナルをパイプラインに変換します,Genie One の Sendoso ギフトで購買シグナルを商談パイプラインに変える
+_common,"Turn it on from the workspace Previews page. Each sandbox has a fixed 4 vCPUs and 8 GB of RAM, and network egress is unrestricted.",ワークスペースの「プレビュー」ページからオンにします。各サンドボックスには固定の 4 つの vCPU と 8 GB の RAM があり、ネットワーク下りは無制限です。,ワークスペースの「プレビュー」ページから有効にします。各サンドボックスは 4 vCPU と 8 GB の RAM で固定され、ネットワークの下り (エグレス) は無制限です。
+_common,"Turn research notebooks in Python, R and kdb+/q into production signals and backtests, and own the libraries the desk and PMs run against.",Python、R、kdb+/q のリサーチノートブックを実稼働シグナルとバックテストに変換し、デスクと PM が実行するライブラリを所有します。,Python、R、kdb+/q のリサーチノートブックを本番シグナルとバックテストに変え、デスクと PM が利用するライブラリを管理します。
+_common,"Turn usage signals into answers with Computer, by DevRev, in Genie One",Genie One の DevRev による Computer で使用状況シグナルを回答に変える,Genie One の Computer (DevRev 提供) で利用状況のシグナルを答えに変える
+_common,"Two shapes exist, Lakebase Postgres projects and Lakebase Provisioned instances. Unity Catalog governs analytical access while Postgres GRANT still governs transactional access.",Lakebase Postgres プロジェクトと Lakebase プロビジョニングされたインスタンスという 2 つの形状が存在します。Unity Catalog は分析アクセスを管理しますが、Postgres GRANT は引き続きトランザクションアクセスを管理します。,Lakebase Postgres プロジェクトと Lakebase Provisioned インスタンスの 2 つの形態があります。Unity Catalog は分析アクセスを管理しますが、トランザクションアクセスは引き続き Postgres GRANT が管理します。
+_common,US West (Oregon),米国西部 (オレゴン州),米国西部 (オレゴン)
+_common,"Umbrella brand over Connect for ingestion, declarative pipelines for transformation and Jobs for orchestration; the pipelines engine is now open source Spark Declarative Pipelines.",インジェストには Connect、変換には宣言型パイプライン、オーケストレーションには Jobs を超える包括的なブランド。パイプラインエンジンはオープンソースの Spark Declarative Pipelines になりました。,取り込みの Connect、変換の宣言型パイプライン、オーケストレーションの Jobs を束ねる包括的なブランド。パイプラインエンジンは現在、オープンソースの Spark Declarative Pipelines です。
+_common,"Unified context, retrieval, and governance of data + AI",データ + AI の統合されたコンテキスト、取得、ガバナンス,データ + AI の統合されたコンテキスト、検索、ガバナンス
+_common,"Unified data engineering in one product: Lakeflow Connect for managed ingestion, Declarative Pipelines for transformation with built-in expectations, and Jobs for orchestration, so Bronze-to-Gold runs on governed, observable pipelines instead of stitched-together tools.",1 つの製品に統合されたデータエンジニアリング: 管理された取り込みのための Lakeflow Connect、組み込みの期待に基づく変換のための宣言パイプライン、およびオーケストレーションのためのジョブ。そのため、Bronze から Gold は、つなぎ合わせられたツールではなく、管理された監視可能なパイプライン上で実行されます。,1 つの製品に統合されたデータエンジニアリング: マネージドな取り込みのための Lakeflow Connect、エクスペクテーションを組み込んだ変換のための Declarative Pipelines、オーケストレーションのための Jobs。つぎはぎのツールではなく、ガバナンスと可観測性を備えたパイプラインで Bronze から Gold までを実行します。
+_common,Unified profile,統一されたプロファイル,統合プロファイル
+_common,Unify your productivity and AI data with Lakeflow Connect,Lakeflow Connect で生産性と AI データを統合,Lakeflow Connect で生産性データと AI データを統合
+_common,"Unity Catalog Metric Views, now in Power BI: one unified, governed semantic layer for all your reporting and AI",Unity Catalog Metric Views、現在は Power BI: すべてのレポートと AI のための 1 つの統合された管理されたセマンティックレイヤー,Unity Catalog Metric Views が Power BI に対応: すべてのレポートと AI のための、ガバナンスの効いた 1 つの統合セマンティックレイヤー
+_common,"Unity Catalog is the single governance layer over data and AI. Tables, models, MCP servers, functions and connections are all securables under the same grants and attribute-based policies, with lineage, discovery and cost controls on top.",Unity Catalog は、データと AI に対する単一のガバナンス層です。テーブル、モデル、MCP サーバー、関数、接続はすべて、同じ権限と属性ベースのポリシーの下でセキュリティ保護可能であり、その上にデータ系統、検出、コスト制御が含まれます。,Unity Catalog は、データと AI に対する単一のガバナンス層です。テーブル、モデル、MCP サーバー、関数、接続はすべて、同じ権限と属性ベースのポリシーの下でセキュリティ保護可能なオブジェクトとなり、その上にリネージ、検出、コスト管理が加わります。
+_common,"Unity Catalog policy, row and column controls, ABAC and the audit log.",Unity Catalog ポリシー、行および列のコントロール、ABAC、および監査ログ。,Unity Catalog ポリシー、行および列の制御、ABAC、監査ログ。
+_common,Unlocking Investment Insights Without Migrating Your Data: Lakehouse Federation,データを移行せずに投資に関する洞察を引き出す: Lakehouse Federation,データを移行せずに投資インサイトを引き出す: Lakehouse Federation
+_common,Up to the last updated date,最終更新日まで,最終更新日時点
+_common,Updated limits and exposure flags pushed back into the risk and OMS systems the desk trades against.,更新された制限とエクスポージャフラグは、デスクが取引するリスクとOMSシステムに押し戻されました。,更新された限度額とエクスポージャーのフラグを、デスクが取引に使うリスクシステムと OMS に書き戻します。
+_common,"Usage, care and network-quality features are engineered in Feature Store and scored in Model Serving, surfacing save offers in the Churn Prevention Hub before the renewal window closes.",使用状況、ケア、ネットワーク品質特徴量は Feature Store で設計され、Model Serving でスコア付けされ、更新期間が終了する前にチャーン防止ハブに保存オファーが表示されます。,利用状況、カスタマーケア、ネットワーク品質の特徴量は Feature Store で作成され、Model Serving でスコアリングされます。更新期間が終わる前に、解約防止ハブに引き止めオファーが表示されます。
+_common,"Usage, cost and adoption reported from system tables on certified Metric Views.",認定済み Metric Views のシステムテーブルから使用状況、コスト、導入状況がレポートされます。,認定済み Metric Views 上で、システムテーブルから使用状況、コスト、導入状況をレポートします。
+_common,Use Cases,使用例,ユースケース
+_common,"Uses OHDSI patient-level prediction on an OMOP model, training an AutoML classifier over configurable cohorts, so the same notebook retargets to other adverse outcomes.",OMOP モデルで OHDSI 患者レベルの予測を使用し、構成可能なコホートに対して AutoML 分類子をトレーニングするため、同じノートブックが他の有害な結果に再ターゲットされます。,OMOP モデルで OHDSI の患者レベル予測を使用し、構成可能なコホートに対して AutoML 分類器をトレーニングするため、同じノートブックを他の有害アウトカムにも転用できます。
+_common,Utilisation,利用,使用率
+_common,"VaR, stress and limit usage across every book on one screen, re-run intraday instead of waiting for the overnight batch.",VaR では、1 つの画面上のすべての書籍にストレスを与えて使用量を制限し、夜間のバッチを待つ代わりに日中に再実行します。,すべてのブックの VaR、ストレス、限度額の使用状況を 1 つの画面に表示し、夜間バッチを待たずに日中に再計算できます。
+_common,"VaR, stress and limit usage across the firm.",VaR、ストレス、会社全体の使用量の制限。,全社の VaR、ストレス、限度額の使用状況。
+_common,"VaR, stress and pricing models scored on demand at book scale.",VaR、ストレス、価格設定モデルは、帳簿規模でオンデマンドでスコア付けされます。,VaR、ストレス、プライシングのモデルを、ブック全体の規模でオンデマンドにスコアリングします。
+_common,"VaR, stress, limit usage and counterparty exposure across the firm.",VaR、ストレス、会社全体の使用量と取引相手のエクスポージャーを制限します。,全社の VaR、ストレス、限度額の使用状況、カウンターパーティエクスポージャー。
+_common,"Validated, de-duplicated and conformed tables with enforced expectations and business keys resolved. The layer most pipelines and agents actually join against.",強制的な期待値と解決されたビジネスキーを備えた、検証、重複排除、適合が行われたテーブル。ほとんどのパイプラインと AI エージェントが実際に参加するレイヤー。,エクスペクテーションを適用し、ビジネスキーを解決した、検証・重複排除・整合済みのテーブル。ほとんどのパイプラインと AI エージェントが実際に結合に使うレイヤーです。
+_common,Vattenfall quantifies carbon impact at second-level granularity,Vattenfall、炭素への影響を秒単位の粒度で定量化,Vattenfall、炭素排出への影響を秒単位の粒度で定量化
+_common,Vendor agents governed through the registry,レジストリを通じて管理されるベンダー AI エージェント,レジストリを通じて統制されるベンダー AI エージェント
+_common,Venue fill rate,取引所のフィルレート,取引執行市場の約定率
+_common,Videos to watch,見るべきビデオ,おすすめの動画
+_common,Visual ingestion tool built on CDAP that typically lands data in Cloud Storage or BigQuery for Databricks to read downstream.,CDAP 上に構築されたビジュアル取り込みツール。通常、Databricks がダウンストリームで読み取るためにデータを Cloud Storage または BigQuery に配置します。,CDAP 上に構築されたビジュアルな取り込みツール。通常、データを Cloud Storage または BigQuery に格納し、Databricks が下流で読み取ります。
+_common,Vital Skills: Upskilling Genie Code with Healthcare and Life Sciences skills,重要なスキル: ヘルスケアとライフサイエンスのスキルによる Genie Code のスキルアップ,Vital Skills: ヘルスケア・ライフサイエンスのスキルで Genie Code を強化
+_common,"Volume, margin and quality on one certified set of Metric Views.",1 つの認定済み Metric Views セットのボリューム、マージン、および品質。,数量、利益率、品質を、認定済みの 1 組の Metric Views で把握します。
+_common,WIP ageing,WIPの老化,仕掛品の滞留
+_common,"Warehouse execution, pick paths and store replenishment.",倉庫での作業、パスの選択、店舗への補充。,倉庫作業、ピッキング経路、店舗への補充。
+_common,"Warranty claims joined to build genealogy and field telemetry so failure modes are fixed at the root, not paid repeatedly.",保証請求は系統図とフィールドテレメトリの構築に結合されているため、故障モードは根本的に修正され、繰り返し支払われることはありません。,保証請求を製造履歴およびフィールドのテレメトリと結合し、故障モードを根本から解消して、繰り返しの支払いを防ぎます。
+_common,Weather & Climate Data Provider,天気と気候のデータプロバイダー,気象・気候データプロバイダー
+_common,Weather & Metocean Provider,天気とメトオーシャンプロバイダー,気象・海象データプロバイダー
+_common,Weekly / on-demand pulls,毎週 / オンデマンドのプル,毎週 / オンデマンドの取得
+_common,Weeks of supply,数週間分の供給,在庫週数
+_common,What are our largest factor sensitivities across the portfolio?,ポートフォリオ全体における最大の要因感応度は何ですか?,ポートフォリオ全体で最も大きいファクター感応度は何ですか?
+_common,What is first-call resolution in the contact centre this week?,今週のコンタクトセンターにおける最初の通話解決とは何ですか?,今週のコンタクトセンターの初回解決率はどのくらいですか?
+_common,What is gross margin after markdowns by department this month?,今月の部門別の値下げ後の総額マージンはいくらですか?,今月の部門別の値下げ後の粗利益はいくらですか?
+_common,What is inside this deck,このデッキの中には何が入っているのか,このデッキの内容
+_common,What is our card fraud loss rate this month versus last?,今月と先月のカード詐欺被害率はどのくらいですか?,今月のカード不正利用の損失率は、先月と比べてどのくらいですか?
+_common,"What is our firm-wide VaR today, and the trend this month?",今日の全社的なVaRと今月の傾向はどうなっているでしょうか?,今日の全社的なVaRと今月の傾向はどうなっていますか?
+_common,What is our open position by node for tomorrow?,明日のノードごとのオープンポジションは何ですか?,明日のノード別のオープンポジションはどのくらいですか?
+_common,What is predictive maintenance on the Databricks platform,Databricks プラットフォームの予知メンテナンスとは何ですか,Databricks プラットフォームの予知保全とは
+_common,What is scrap cost by line and product this month versus last?,今月と先月のライン別および製品別のスクラップコストはいくらですか?,今月のライン別・製品別のスクラップコストは、先月と比べてどのくらいですか?
+_common,What is the alert-to-SAR conversion rate by investigator team?,調査チームによるアラートから SAR への変換率はどのくらいですか?,調査チーム別の、アラートから SAR への転換率はどのくらいですか?
+_common,What is the current alarm-to-restoration time by region?,地域ごとの現在の警報から復旧までの時間はどれくらいですか?,地域別の、現在の警報から復旧までの時間はどれくらいですか?
+_common,What it does,何をするのか,機能
+_common,What it explores,調査内容,内容
+_common,What it is,それは何ですか,概要
+_common,What makes a catalog open? Unity Catalog Advances the Open Lakehouse,カタログを開くには何が必要ですか? Unity Catalog はオープン Lakehouse を前進させます,オープンなカタログの条件とは? Unity Catalog がオープン Lakehouse を前進させます
+_common,"What the platform does in this industry. Click a use case for its story: the problem it solves, who benefits, how it is built, the products it uses and real Databricks customer stories.",この業界におけるプラットフォームの役割。ユースケースをクリックすると、そのストーリーが表示されます。解決する問題、誰に利益をもたらすか、どのように構築されるか、使用する製品、実際の Databricks 顧客のストーリーなどです。,この業界でプラットフォームが果たす役割。ユースケースをクリックすると、そのストーリーが表示されます。解決する課題、恩恵を受ける人、構築方法、使用する製品、実際の Databricks 顧客事例をご覧いただけます。
+_common,"What the platform is used for, drawn from multiple industries: each tile is labelled with the industry it comes from. An industry view replaces this band with that sector’s own.",複数の業界から抽出されたプラットフォームの用途: 各タイルには、その業界のラベルが付いています。業界の見解では、このバンドをそのセクター独自のバンドに置き換えます。,複数の業界から集めた、プラットフォームの用途です。各タイルには、その業界のラベルが付いています。業界ビューでは、このバンドがその業界独自の内容に置き換わります。
+_common,What to Look for in a Postgres Managed Service: A Technical Buyer's Checklist,Postgres マネージドサービスで何を探すべきか: 技術的な購入者のチェックリスト,Postgres マネージドサービスの選び方: 技術担当者のための購入チェックリスト
+_common,"What was OEE by line and shift yesterday, and where did the losses go?",昨日のラインとシフト別の OEE はいくらでしたか?損失はどこに消えましたか?,昨日のライン別・シフト別の OEE はどのくらいで、ロスはどこで発生しましたか?
+_common,What was our implementation shortfall by desk this week?,今週のデスク別の実装不足はどれくらいでしたか?,今週のデスク別のインプリメンテーションショートフォールはどのくらいでしたか?
+_common,What were comparable sales yesterday by banner and category?,昨日のバナー別およびカテゴリ別の比較可能な売上は何ですか?,昨日の業態別・カテゴリ別の既存店売上はどのくらいでしたか?
+_common,What would a line-rate or changeover change do to throughput before we run it?,ラインレートまたは切り替えの変更は、実行前にスループットにどのような影響を与えるでしょうか?,ラインレートや段取り替えの変更は、スループットにどのような影響を与えるか、実施前にわかりますか?
+_common,"What's new for Genie in Microsoft: Copilot Cowork and Chat, Microsoft Teams, and Excel.",Microsoft の Genie の新機能: Copilot Cowork と Chat、Microsoft Teams、および Excel。,Microsoft での Genie の新機能: Copilot Cowork と Chat、Microsoft Teams、Excel。
+_common,"When partner-powered AI features are disabled, the Databricks-hosted models that power Genie Code are available in CSP workspaces with the HIPAA compliance standard (all supported regions), the FedRAMP Moderate compliance standard (in US regions), and the PCI-DSS and HITRUST compliance standards (in US and Australia/New Zealand regions). They are not available with other compliance standards.",パートナーによる AI 機能が無効になっている場合、Genie Code を強化する Databricks ホストモデルは、HIPAA コンプライアンス標準 (サポートされているすべてのリージョン)、FedRAMP Moderate コンプライアンス標準 (米国リージョン)、および PCI-DSS および HITRUST コンプライアンス標準 (米国およびオーストラリア/ニュージーランドリージョン) を備えた CSP ワークスペースで利用できます。他のコンプライアンス規格では使用できません。,パートナー提供の AI 機能が無効になっている場合、Genie Code を支える Databricks ホスト型モデルは、HIPAA コンプライアンス標準 (サポートされているすべてのリージョン)、FedRAMP Moderate コンプライアンス標準 (米国リージョン)、および PCI-DSS および HITRUST コンプライアンス標準 (米国およびオーストラリア/ニュージーランドリージョン) の CSP ワークスペースで利用できます。他のコンプライアンス標準では使用できません。
+_common,"When partner-powered AI features are disabled, the Databricks-hosted models that power Genie Code are available in CSP workspaces with the HIPAA compliance standard. Other compliance standards are not supported.",パートナー提供の AI 機能が無効になっている場合、Genie Code を強化する Databricks ホスト型モデルは、HIPAA コンプライアンス標準を備えた CSP ワークスペースで利用できます。他の準拠規格はサポートされていません。,パートナー提供の AI 機能が無効になっている場合、Genie Code を支える Databricks ホスト型モデルは、HIPAA コンプライアンス標準の CSP ワークスペースで利用できます。他のコンプライアンス標準はサポートされていません。
+_common,"When the partner-powered AI features setting is disabled, AI assistive features use Azure Databricks-hosted models where available for workspaces in the US and EU data boundary. For workspaces in other geographies, Azure Databricks-hosted models require cross geography processing.",パートナー提供の AI 機能設定が無効になっている場合、AI 支援機能は、米国と EU のデータ境界内のワークスペースで利用可能な Azure Databricks でホストされたモデルを使用します。他の地域のワークスペースの場合、Azure Databricks でホストされるモデルは、地理を越えた処理を必要とします。,パートナー提供の AI 機能の設定が無効になっている場合、米国と EU のデータ境界内のワークスペースでは、AI 支援機能は Azure Databricks でホストされたモデルを利用可能な範囲で使用します。他の地域のワークスペースでは、Azure Databricks でホストされるモデルの利用に Geo 間処理が必要です。
+_common,"When the partner-powered AI features setting is disabled, AI assistive features use Databricks-hosted models where available for workspaces in the Americas and Europe. For workspaces in other geographies, Databricks-hosted models require cross geography processing.",パートナー提供の AI 機能設定が無効になっている場合、AI 支援機能は、アメリカとヨーロッパのワークスペースで利用可能な Databricks ホストモデルを使用します。他の地域のワークスペースの場合、Databricks でホストされるモデルは地理を越えた処理を必要とします。,パートナー提供の AI 機能の設定が無効になっている場合、南北アメリカとヨーロッパのワークスペースでは、AI 支援機能は Databricks でホストされたモデルを利用可能な範囲で使用します。他の地域のワークスペースでは、Databricks でホストされるモデルの利用に Geo 間処理が必要です。
+_common,Where are outages affecting the most subscribers today?,現在、最も多くの加入者に影響を与えている障害はどこにありますか?,今日、最も多くの加入者に影響を与えている障害はどこで発生していますか?
+_common,Where are we paying the most in spread by symbol?,シンボル別スプレッドで最も多く支払っているのはどこでしょうか?,スプレッドの支払いが最も多い銘柄はどれですか?
+_common,"Where execution traders see slippage, venue performance and cost against benchmark before and after every fill, on Databricks Apps over Lakebase.",約定トレーダーがスリッページを確認する場合、Lakebase よりも Databricks Apps で約定の前後でパフォーマンスとコストをベンチマークと比較します。,執行トレーダーが、約定の前後でスリッページ、取引執行市場別のパフォーマンス、ベンチマーク対比のコストを確認する画面。Lakebase を基盤とする Databricks Apps で提供します。
+_common,Where is prior-auth turnaround exceeding target?,事前認証のターンアラウンドが目標を上回っているのはどこですか?,事前承認の所要時間が目標を超えているのはどこですか?
+_common,"Where quants build, backtest and promote signals from notebook to monitored pipeline against governed tick and factor data.",クオンツが、管理されたティックおよびファクターデータに対してノートブックから監視対象のパイプラインにシグナルを構築、バックテスト、プロモートする場所。,クオンツが、ガバナンスの効いたティックデータとファクターデータを使ってシグナルを構築、バックテストし、ノートブックから監視対象のパイプラインへ昇格させる場所。
+_common,Where the architecture reads from,アーキテクチャがどこから読み取るのか,アーキテクチャの読み取り元
+_common,Which CAPAs are open past their target closure date?,閉鎖予定日を過ぎても営業している CAPA はどれですか?,完了予定日を過ぎても未完了の CAPA はどれですか?
+_common,"Which Data Collaboration Tool: OpenSharing, Clean Rooms, Marketplace",どのデータコラボレーションツール: OpenSharing、Clean Rooms、Marketplace,どのデータコラボレーションツールを選ぶか: OpenSharing、Clean Rooms、Marketplace
+_common,Which SKUs are overstocked and heading into markdown season?,在庫が過剰で値下げシーズンに入っているのはどの SKU ですか?,在庫過剰のまま値下げシーズンに入ろうとしている SKU はどれですか?
+_common,Which accounts are below device-utilisation target?,どのアカウントがデバイス使用率の目標を下回っていますか?,デバイス使用率が目標を下回っている取引先はどれですか?
+_common,Which alert types have the worst false-positive rate right now?,現時点で誤検知率が最も悪いアラートタイプはどれですか?,現時点で誤検知率が最も高いアラートタイプはどれですか?
+_common,Which alert types have the worst false-positive rate?,誤検知率が最も悪いアラートタイプはどれですか?,誤検知率が最も高いアラートタイプはどれですか?
+_common,Which algos are underperforming on market impact right now?,現在、市場への影響においてパフォーマンスが劣っているアルゴリズムはどれですか?,現在、マーケットインパクトのパフォーマンスが劣っているアルゴリズムはどれですか?
+_common,Which categories are beating and missing the merchandise plan?,どのカテゴリーが商品計画を上回っていて、どのカテゴリーが商品計画を逃しているのでしょうか?,商品計画を上回っているカテゴリーと、下回っているカテゴリーはどれですか?
+_common,Which cells have the worst dropped-call rate right now?,現在、通話切れ率が最も悪いセルはどれですか?,現在、呼切断率が最も高いセルはどれですか?
+_common,Which desks are closest to their exposure limits right now?,現在、暴露限界に最も近いデスクはどれですか?,現在、エクスポージャー限度額に最も近いデスクはどれですか?
+_common,Which merchant categories are driving the most confirmed fraud?,最も多く確認されている詐欺行為を引き起こしている販売者カテゴリーはどれですか?,確認済みの不正が最も多い加盟店カテゴリーはどれですか?
+_common,Which permits are closest to their limit right now?,現在、制限に最も近い許可はどれですか?,現在、上限に最も近い許認可はどれですか?
+_common,Which sites show degrading performance counters this week?,今週、パフォーマンスカウンターの低下を示しているサイトはどれですか?,今週、パフォーマンスカウンターが悪化しているサイトはどれですか?
+_common,Which traders showed spoofing-like order patterns this week?,今週、なりすましのような注文パターンを示したトレーダーはどれですか?,今週、見せ玉のような注文パターンを示したトレーダーは誰ですか?
+_common,Which transport paths are approaching capacity?,どの輸送経路が容量に近づいていますか?,容量の上限に近づいている伝送路はどれですか?
+_common,Which venues delivered the best fill quality for large orders?,大口注文に対して最高の約定品質を提供したのはどの取引所ですか?,大口注文で約定品質が最も高かった取引執行市場はどれですか?
+_common,Who benefits,誰が得をするのか,恩恵を受ける人
+_common,Who is in this team,このチームには誰がいますか,このチームのメンバー
+_common,Who reads what the platform produces,プラットフォームが生成するものを誰が読むのか,プラットフォームの成果を利用する人
+_common,Who uses it,誰が使うのか,利用者
+_common,Why PostgreSQL 19 shipped late,PostgreSQL 19 の出荷が遅れた理由,PostgreSQL 19 のリリース遅延の理由
+_common,Win rate,勝率,受注率
+_common,Work-order backlog,作業指示書のバックログ,作業指示の未処理残
+_common,Workforce,労働力,人材
+_common,Workforce Safety,労働者の安全,従業員の安全
+_common,Worth knowing,知る価値がある,知っておきたいこと
+_common,Yield,収率,イールド
+_common,Yield Engineering,歩留り工学,歩留まり技術
+_common,Yield Excursion Detection,イールドエクスカーションの検出,歩留まり異常の検出
+_common,Your Next Growth Channel: Bring Your App to Databricks Marketplace,次の成長チャネル: アプリを Databricks Marketplace に導入,次の成長チャネル: アプリを Databricks Marketplace で公開
+_common,Your data stays in your own cloud,データは独自のクラウドに留まります,データはお客様自身のクラウドに留まります
+_common,"Your data stays in your own cloud storage under Unity Catalog, and serverless compute reaches it from the Databricks account over private connectivity.",データは Unity Catalog の下の独自のクラウドストレージに保存され、サーバーレスコンピューティングは Databricks アカウントからプライベート接続経由でデータにアクセスします。,データは Unity Catalog の管理下でお客様自身のクラウドストレージに残り、サーバーレスコンピューティングは Databricks アカウントからプライベート接続経由でデータにアクセスします。
+_common,ZeroOps,ゼロオプス,ZeroOps
+_common,Zerobus Ingest for telemetry and IoT at scale,Zerobus Ingest による大規模なテレメトリと IoT,大規模なテレメトリと IoT のための Zerobus Ingest
+_common,Zerobus Ingest is Beta in Databricks on AWS GovCloud. See Databricks on AWS GovCloud.,Zerobus Ingest は、AWS GovCloud 上の Databricks のベータ版です。AWS GovCloud の Databricks を参照してください。,Zerobus Ingest は、Databricks on AWS GovCloud ではベータ版です。Databricks on AWS GovCloud を参照してください。
+_common,Zerobus for real-time authorisations,リアルタイム認証の Zerobus,リアルタイムオーソリ用 Zerobus
+_common,Zerobus push ingestion at 10+ GB/s,Zerobus プッシュ取り込みは 10 GB/秒以上,10 GB/秒以上の Zerobus プッシュ取り込み
+_common,Zoom into Consumers,消費者にズームインする,コンシューマーにズームイン
+_common,Zoom into External Ingestion,外部取り込みをズームイン,外部取り込みにズームイン
+_common,Zoom into Sources,ソースにズームインする,ソースにズームイン
+_common,Zoom into Teams,チームにズームインする,チームにズームイン
+_common,"Zoom into the platform on its own: hides sources, consumers, the apps band and cloud services",プラットフォーム自体にズームインします: ソース、コンシューマー、アプリバンド、クラウドサービスを非表示にします,プラットフォームだけにズームインします: ソース、コンシューマー、アプリバンド、クラウドサービスを非表示にします
+_common,"agents built and evaluated against governed tools, not a private prompt.",AI エージェントは、プライベートプロンプトではなく、管理されたツールに対して構築および評価されます。,プライベートなプロンプトではなく、ガバナンスの効いたツールに対して構築・評価される AI エージェント。
+_common,apps hosted next to the data with no separate web tier to secure.,アプリはデータの隣でホストされ、保護する別の Web 層はありません。,データの隣でホストされ、別途保護すべき Web 層のないアプリ。
+_common,being the first to notice a definition has quietly drifted.,定義が静かに漂流していることに最初に気づきました。,定義がいつの間にかずれていることに、最初に気づくこと。
+_common,"causality, labeling impact and the benefit-risk narrative.",因果関係、ラベリングの影響、利益とリスクの物語。,因果関係、添付文書への影響、ベネフィット・リスクの説明。
+_common,cellcentric gets more teams building dashboards with Databricks AI/BI,cellcentric により、Databricks AI/BI を使用してダッシュボードを構築するチームが増えます,cellcentric、Databricks AI/BI でダッシュボードを構築するチームを拡大
+_common,change events on key entities,キーエンティティのイベントを変更する,主要エンティティの変更イベント
+_common,counterparty and issuer exposure under stress.,カウンターパーティと発行体のストレス下でのエクスポージャー。,ストレス下でのカウンターパーティと発行体へのエクスポージャー。
+_common,"dashboards built on certified Metric Views, not a private query.",ダッシュボードはプライベートクエリではなく、認定された Metric Views に基づいて構築されています。,プライベートなクエリではなく、認定済みの Metric Views に基づいて構築されたダッシュボード。
+_common,"dbt projects and other external transformation engines running their models on Databricks SQL warehouses, so the transformation layer a team already owns keeps its tests and its lineage while the compute and governance move to Unity Catalog.",dbt プロジェクトやその他の外部変換エンジンは、Databricks SQL ウェアハウスでモデルを実行しているため、チームがすでに所有している変換レイヤーは、コンピューティングとガバナンスが Unity Catalog に移行している間、テストとデータリネージを維持します。,dbt プロジェクトやその他の外部変換エンジンが、モデルを Databricks SQL ウェアハウスで実行します。コンピューティングとガバナンスは Unity Catalog に移行し、チームがすでに所有している変換レイヤーはテストとデータリネージをそのまま維持します。
+_common,depth and trade tables conformed with expectations on every tick feed.,デプステーブルとトレードテーブルは、すべてのティックデータフィードの期待と一致しました。,すべてのティックデータフィードにエクスペクテーションを適用して整合させた、板情報と取引のテーブル。
+_common,dispatch and work-order state with governed writes.,管理された書き込みによるディスパッチおよび作業指示の状態。,ガバナンスの効いた書き込みによる、ディスパッチと作業指示の状態。
+_common,distributed Monte Carlo VaR and revaluation across the full position set.,モンテカルロ VaR と再評価をポジションセット全体にわたって分散します。,ポジション全体にわたる分散モンテカルロ VaR と再評価。
+_common,engagement events as they occur,ユーザーエンゲージメントイベントの発生時,エンゲージメントイベントの発生時
+_common,every run tracked so a production model can be explained six months later.,すべての実行が追跡されるため、6 か月後に量産モデルを説明できます。,すべての実行を追跡し、6 か月後でも本番モデルを説明可能にします。
+_common,existing dbt projects keeping their tests and lineage on Databricks.,既存の dbt プロジェクトは、Databricks 上でテストとデータリネージュを維持します。,テストとデータリネージを Databricks 上で維持する既存の dbt プロジェクト。
+_common,exposure and sensitivities by book and factor.,本と要素ごとの暴露と感受性。,ブック別・ファクター別のエクスポージャーと感応度。
+_common,"exposure limits, mark-to-market and hedge effectiveness across the book.",エクスポージャ制限、時価評価、帳簿全体にわたるヘッジの有効性。,ブック全体のエクスポージャー限度額、時価評価、ヘッジの有効性。
+_common,"features that read identically in training and in serving, where drift starts.",ドリフトが始まるトレーニング中とサービング中、特徴は同じように読み取られます。,ずれ (ドリフト) が生じやすいトレーニング時とサービング時で、同じように読み取られる特徴量。
+_common,"flare, vent and greenhouse filings from governed sensor lineage.",管理されたセンサーデータ系統からのフレア、ベント、および温室のファイル。,ガバナンスの効いたセンサーデータのリネージに基づく、フレア、ベント、温室効果ガスの届出。
+_common,for,のために,業界:
+_common,freshness of the tick and reference tables every desk and subscriber depends on.,ティックテーブルと参照テーブルの鮮度は、すべてのデスクと加入者に依存します。,すべてのデスクと契約者が依存する、ティックテーブルと参照テーブルの鮮度。
+_common,freshness of the tick and reference tables the desks open at the bell.,ダニの鮮度や参照テーブル、ベルが鳴ると机が開きます。,取引開始とともにデスクが開く、ティックテーブルと参照テーブルの鮮度。
+_common,"gross margin, cash and the efficiency of growth.",総マージン、現金、そして成長の効率。,粗利益、現金、成長の効率。
+_common,"growth, margin and cost to serve reading the same in every meeting they are quoted in.",成長、マージン、および提供コストは、引用されるすべての会議で同じです。,どの会議で引用されても同じ意味を持つ、成長、マージン、サービス提供コスト。
+_common,high-frequency sensor readings,高周波センサーの測定値,高頻度のセンサー測定値
+_common,hundreds of checks/sec at peak,ピーク時は毎秒数百のチェック,ピーク時は毎秒数百の会計伝票
+_common,hundreds of moves/sec at peak,ピーク時は毎秒数百回の移動,ピーク時は毎秒数百件の在庫移動
+_common,hundreds of postings/sec,毎秒数百件の投稿,毎秒数百件の転記
+_common,hundreds-thousands of events/sec,1秒あたり数十万のイベント,1秒あたり数百～数千のイベント
+_common,hundreds-thousands of order events/sec,1秒あたり数十万の注文イベント,1秒あたり数百～数千の注文イベント
+_common,iFood tests business hypotheses with Databricks and Tableau,iFood は Databricks と Tableau を使用してビジネス仮説をテストします,iFood、Databricks と Tableau でビジネス仮説を検証
+_common,"lineage and access history behind every control, on the catalogue the business reads.",企業が読み取るカタログ上のあらゆるコントロールの背後にあるデータ系統とアクセス履歴。,ビジネス部門が参照するカタログ上の、あらゆる統制を裏付けるデータリネージとアクセス履歴。
+_common,managed connectors instead of a hand-written extract per source.,ソースごとに手書きの抽出の代わりに管理されたコネクタを使用します。,ソースごとに手書きする抽出処理に代わる、マネージドコネクタ。
+_common,"management-of-change, incident trends and the barriers behind a safe envelope.",変化の管理、インシデントの傾向、安全な封筒の背後にある障壁。,変更管理、インシデントの傾向、安全な運転範囲を支える防護策。
+_common,"manipulation, spoofing and wash-trade investigations.",操作、なりすまし、ウォッシュトレードの調査。,相場操縦、見せ玉、仮装売買の調査。
+_common,non-conformance and corrective action across the supplier base.,サプライヤー全体にわたる不適合と是正措置。,サプライヤーベース全体にわたる不適合と是正措置。
+_common,"nonconformance, disposition and SPC at the line.",ラインでの不適合、判定および SPC。,ラインでの不適合、処置判定、SPC。
+_common,not yet generally available,まだ一般には入手できません,まだ一般提供されていません
+_common,"offtake structure, shape and imbalance risk.",オフテイクの構造、形状、アンバランスのリスク。,オフテイクの構造、シェイプ、インバランスのリスク。
+_common,one certified number behind the forecast and the board pack.,予想とボードパックの後ろに認定された数字が1つあります。,予測と取締役会資料を支える、認定済みの 1 つの数字。
+_common,one definition of revenue every tool reads.,すべてのツールが読み取る収益の定義は 1 つです。,すべてのツールが読み取る、収益の単一の定義。
+_common,permit limits and the evidence trail before regulator inspections.,許可制限と規制当局の検査前の証拠追跡。,許可の上限値と、規制当局の検査に備えた証跡。
+_common,pricing and valuation engines wired into governed pipelines.,管理されたパイプラインに組み込まれた価格設定および評価エンジン。,ガバナンスの効いたパイプラインに組み込まれたプライシングおよび評価エンジン。
+_common,"queried in place, no copy",その場でクエリされ、コピーはありません,コピーせずにその場でクエリ
+_common,"raw tables shaped into tested, documented marts.",生のテーブルを、テストされ文書化されたマートに成形します。,テストされ文書化されたマートに整えられた生のテーブル。
+_common,regions,地域,リージョン
+_common,research notebooks turned into production signals the desk trades on.,研究ノートは、デスクが取引する生産信号に変わりました。,デスクが取引に使う本番シグナルへと変わるリサーチノートブック。
+_common,"risk numbers timely, explainable and reproducible for the regulator.",リスク数値は規制当局にとってタイムリーで説明可能かつ再現可能です。,規制当局に対して適時に示せ、説明可能で再現可能なリスク数値。
+_common,scheduling and hedging generation into the ISO.,発電のスケジュールとヘッジを ISO に組み込む。,ISO への発電スケジュールの提出とヘッジ。
+_common,"segments, propensity and the next best action per customer.",セグメント、傾向、顧客ごとのネクスト・ベスト・アクション。,セグメント、傾向スコア、顧客ごとのネクスト・ベスト・アクション。
+_common,self-service numbers they filter themselves rather than raising a ticket for.,チケットを発行するのではなく、自分自身でフィルタリングするセルフサービス番号。,チケットを起票せずに、自分で絞り込めるセルフサービスの数値。
+_common,semi-structured,半構造化された,半構造化
+_common,single-row reads and writes on Lakebase over the same governed data.,同じ管理対象データに対する Lakebase 上の単一行の読み取りと書き込み。,ガバナンスの効いた同じデータに対する、Lakebase 上の単一行の読み取りと書き込み。
+_common,soon,すぐ,近日公開
+_common,structured,構造化された,構造化
+_common,sub-GB per submission,提出ごとにサブ GB,提出ごとに 1 GB 未満
+_common,sub-GB/day,1 日あたり GB 未満,1 日あたり 1 GB 未満
+_common,submissions that trace back to source without a spreadsheet trail.,スプレッドシートの痕跡を持たずにソースまで遡って提出するもの。,スプレッドシートをたどらなくても、ソースまで追跡できる提出書類。
+_common,switch to this region,この地域に切り替える,このリージョンに切り替える
+_common,tens of eligibility checks/sec,毎秒数十回の適格性チェック,毎秒数十件の適格性チェック
+_common,tens of engagement events/sec,毎秒数十のユーザーエンゲージメントイベント,毎秒数十のエンゲージメントイベント
+_common,tens-hundreds of events/sec,毎秒数万のイベント,毎秒数十～数百のイベント
+_common,tens-hundreds of events/sec at peak,ピーク時で数万イベント/秒,ピーク時で数十～数百イベント/秒
+_common,tens-hundreds of messages/sec,毎秒数百のメッセージ,毎秒数十～数百のメッセージ
+_common,tens-hundreds of readings/sec,数万回/秒の読み取り,数十～数百回/秒の読み取り
+_common,"the Bronze-to-Silver path for ERP, MES and historian feeds.",ERP、MES、およびヒストリアンデータフィードの Bronze から Silver へのパス。,ERP、MES、およびヒストリアンのデータフィードの Bronze から Silver への経路。
+_common,"the exception queue and the action taken on live data, not last night's extract.",昨夜の抽出ではなく、例外キューとライブデータに対して実行されたアクション。,昨夜の抽出データではなく、ライブデータに基づく例外キューと対応。
+_common,the factor and pricing libraries PMs and the desk run against.,PM とデスクが実行する要素と価格設定のライブラリ。,PM とデスクが利用する、ファクターとプライシングのライブラリ。
+_common,"the forecasting, propensity, risk and pricing models that must still hold.",今後も維持しなければならない予測、傾向、リスク、価格モデル。,本番投入後も有効であり続けるべき、予測、傾向スコア、リスク、価格設定のモデル。
+_common,the loss buckets and the Kaizen backlog that lift throughput.,スループットを向上させる損失バケットとカイゼンバックログ。,スループットを向上させるロス区分とカイゼンのバックログ。
+_common,the pager when a published table stalls before the business reads it.,公開されたテーブルがビジネスで読み取られる前に停止した場合のポケットベル。,ビジネス部門が読む前に公開済みテーブルが停止したときの呼び出し対応。
+_common,the question the business cannot answer for itself.,企業自身では答えられない質問です。,ビジネス部門が自力では答えられない問い。
+_common,the risk position and whether a control actually held.,リスクポジションとコントロールが実際に保持されているかどうか。,リスクポジションと、統制が実際に機能したかどうか。
+_common,"the shift board, labour loading and WIP ageing on the floor.",シフトボード、労働力の積載、およびフロア上の WIP の老化。,シフトボード、作業負荷の割り当て、現場の仕掛品の滞留。
+_common,tracking and serving models in the operational path.,運用パスにおけるモデルの追跡と提供。,業務経路におけるモデルの追跡とサービング。
+_common,unstructured,構造化されていない,非構造化
+_common,"variable, event-driven",変数、イベント駆動型,変動、イベント駆動型
+_common,varies by payload,積載量によって異なります,ペイロードによって異なります
+_common,"who can see which data, and where a number actually came from.",どのデータが実際にどこから来たのかを誰が確認できるのか。,誰がどのデータを見られるのか、数字が実際にどこから来たのか。
+_common,work-order and hold-release state with governed writes.,管理された書き込みによる作業指示と保留解除状態。,ガバナンスの効いた書き込みによる、作業指示と保留・解除の状態。
+exchanges,Central Counterparty (Clearing House),中央取引相手（手形交換所）,中央清算機関（CCP）
+exchanges,Exchange Exec,交換幹部,取引所幹部
+exchanges,OUCH,痛い,OUCH
+exchanges,"case, member-limit and fee-schedule writeback into venue systems.",ケース、メンバー制限、および料金スケジュールを交換システムに書き戻します。,ケース、メンバー制限、および料金スケジュールを取引所システムに書き戻します。
