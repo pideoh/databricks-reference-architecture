@@ -488,6 +488,9 @@ function offline(){
       if(/Zq\s*\d|\d\s*qZ/.test(t)) fails.push(`[${l}] a masking token is left in '${s.slice(0, 60)}'`);
       if(/[\u200B\uFEFF]/.test(t)) fails.push(`[${l}] a zero-width space hides in '${s.slice(0, 60)}'`);
       if(l === 'he' && /[\u0591-\u05C7]/.test(t)) fails.push(`[he] vowel points in '${s.slice(0, 60)}'`);
+      if(l === 'ja' && /[\u30A1-\u30F6\u30FC] +[\u30A1-\u30F6]/.test(t)) fails.push(`[ja] a space between katakana words in '${s.slice(0, 60)}' => '${t.slice(0, 60)}'`);
+      if(l === 'ja' && /\d +[\uFF5E\u301C] *\d|\d[\uFF5E\u301C] +\d/.test(t)) fails.push(`[ja] a space inside a number range in '${s.slice(0, 60)}' => '${t.slice(0, 60)}'`);
+      if(l === 'ja' && /\u3002 /.test(t)) fails.push(`[ja] a space after a full stop in '${s.slice(0, 60)}' => '${t.slice(0, 60)}'`);
       if(build && !build.SENTENCE_END.test(s) && build.ADDED_END.test(t)) fails.push(`[${l}] a full stop the English does not have in '${s.slice(0, 60)}' => '${t.slice(-40)}'`);
       const found = build ? build.protect(s, l).found : [];
       const lost = found.find(f => (named.has(f) || named.has(one(f))) && !t.includes(f) && !(named.has(one(f)) && t.includes(one(f))));
